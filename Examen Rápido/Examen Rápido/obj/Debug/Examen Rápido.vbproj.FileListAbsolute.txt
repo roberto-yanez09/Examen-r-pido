@@ -1,0 +1,12 @@
+C:\ROBERTO 24650\Examen Rápido\Examen Rápido\bin\Debug\Examen Rápido.exe.config
+C:\ROBERTO 24650\Examen Rápido\Examen Rápido\bin\Debug\Examen Rápido.exe
+C:\ROBERTO 24650\Examen Rápido\Examen Rápido\bin\Debug\Examen Rápido.pdb
+C:\ROBERTO 24650\Examen Rápido\Examen Rápido\bin\Debug\Examen Rápido.xml
+C:\ROBERTO 24650\Examen Rápido\Examen Rápido\obj\Debug\Examen Rápido.vbprojAssemblyReference.cache
+C:\ROBERTO 24650\Examen Rápido\Examen Rápido\obj\Debug\Examen_Rápido.Form1.resources
+C:\ROBERTO 24650\Examen Rápido\Examen Rápido\obj\Debug\Examen_Rápido.Resources.resources
+C:\ROBERTO 24650\Examen Rápido\Examen Rápido\obj\Debug\Examen Rápido.vbproj.GenerateResource.cache
+C:\ROBERTO 24650\Examen Rápido\Examen Rápido\obj\Debug\Examen Rápido.vbproj.CoreCompileInputs.cache
+C:\ROBERTO 24650\Examen Rápido\Examen Rápido\obj\Debug\Examen Rápido.exe
+C:\ROBERTO 24650\Examen Rápido\Examen Rápido\obj\Debug\Examen Rápido.xml
+C:\ROBERTO 24650\Examen Rápido\Examen Rápido\obj\Debug\Examen Rápido.pdb
